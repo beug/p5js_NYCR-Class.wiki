@@ -41,12 +41,12 @@ W3Schools Reference on [Javascript Data Types](https://www.w3schools.com/js/js_d
   * boolean: True or False statements – we'll talk more about these.
   
 
->     var logical_test_1 = "true";	  //string 
-    var logical_test_2 = 1;		//integer
-    var logical_test_3 = true; 		//bool 
-    var logical_test_4 = "false"; 	//string 
-    var logical_test_5 = 0; 		//integer 
-    var logical_test_6 = false; 	//bool 
+>>>     var logical_test_1 = "true";	//string 
+>>>     var logical_test_2 = 1;		//integer
+>>>     var logical_test_3 = true;	//bool 
+>>>     var logical_test_4 = "false";	//string 
+>>>     var logical_test_5 = 0;		//integer 
+>>>     var logical_test_6 = false;	//bool 
 	
   * arrays
 * __how the DOM intereperets__
