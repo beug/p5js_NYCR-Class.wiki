@@ -185,10 +185,10 @@ There are many shape primitives in p5js, here are a few examples to start with:
 
 | Name of function |( arguments )| Example | Description |
 |-------------------|-------------|---------|-------------|
-|[``ellipse();``](https://p5js.org/reference/#/p5/ellipse) |||
-|[``line();``](https://p5js.org/reference/#/p5/line)    |||
-|[``rect();``]()    |||
-|[``triangle();``]()|||
+|[``ellipse();``](https://p5js.org/reference/#/p5/ellipse) |(x coordinate, y coordinate, width, height)| ``ellipse(50, 50, 100, 100);``| draw an ellipse on the canvas |
+|[``rect();``](https://p5js.org/reference/#/p5/rect)|(x coordinate, y coordinate, width, height)|``rect((50, 50, 100, 175);``| draw a rectangle on the canvas|
+|[``line();``](https://p5js.org/reference/#/p5/line)    |(x coordinate 1, y coordinate 1, x coordinate 2, y coordinate 2)|``line(10, 20, 30, 40);``| draw a line between to points on the canvas |
+|[``triangle();``](https://p5js.org/reference/#/p5/triangle)|(x1,y1,x2,y2,x3,y3)||
 
 ### Now is probably a good time to talk about Axis
 
@@ -196,6 +196,8 @@ So we've defined our canvas as 640 pixels across the horizontal axis and 480 pix
 
 ### mouseX / mouseY
 Now that we've talked about axis, naturally we need to cut straight to mouse position. mouseX and mouseY are one of the niftiest and easist little built-in interactivity tricks in p5js. They are just what they sound like – whenever your mouse moves on the canvas, p5 will get a callback from the browser that will return the position of the mouse. Unlike most of the other syntax we've seen in p5js thus far, ``mouseX`` and ``mouseY`` don't work like functions – they are more like variables that get updated by the browser at the speed of our sketch. We call them just by using their name, and they return a numeric value based on the Axis that we discussed in the previous section.
+
+TODO: insert image
 
 ### console.log()
 In order to get a glimpse under the hood and see these numbers in action, we can use some of javascript's built-in debugging tools. The single most important debugging tool that you have at your fingertips is: ``console.log();``
@@ -253,8 +255,8 @@ function draw(){
 ```
 
 
-### It is time to talk about the ``background();`` again
-Since now we've got a sketch that makes it seem like we're high on drawing snakes, we should reconsider the ``background()``. Drawing the background is purely optional – there are reasons you might want to call it during the setup, other times it is usefull in the draw loop.
+### It is time to talk about the [``background();``](https://p5js.org/reference/#/p5/background) again
+Since now we've got a sketch that makes it seem like we're high on drawing snakes, we should reconsider the [``background();``](https://p5js.org/reference/#/p5/background). Drawing the background is purely optional – there are reasons you might want to call it during the setup, other times it is usefull in the draw loop.
 
 While we're here we should witness the full power of the background, by utilizing all of it's arguments: ``background(R, G, B, ALPHA);``
 
@@ -305,7 +307,7 @@ Other things we can do with shapes
 * ``+=`` shorthand for add n to x 
 * ``-=`` shorthand for subtract n from x
 
-If we go back to our ``console.log()`` tool, we can use JavaScript to compute some things for us. Try it out!
+If we go back to our ``console.log()`` tool, we can use JavaScript to compute some things for us. Try out some math in your draw loop!
 
 ``console.log(2017-1983);``
 > \> 34
@@ -379,13 +381,14 @@ These are a few more functions that allow you to control the fill color, the col
 |[``noStroke();``](https://p5js.org/reference/#/p5/noStroke)|``none``| |similar to using stroke and setting the alpha to 0 |
 |[``strokeWeight();``](https://p5js.org/reference/#/p5/strokeWeight)|``number``| ``strokeWeight(4);``|any positive interger will determine the width of the outline in pixels|
 
-Note that when you apply one of these
+Note that when you apply one of these settings to our draw loop it will affect every other shape in the draw loop regardless of where it is. While that can be convenient if you want all your shapes to be the same color and have the same aspects of outline, you might not always want that. That's where [``push();``](https://p5js.org/reference/#/p5/push) and [``pop();``](https://p5js.org/reference/#/p5/pop) come in!
 
 
 
 
-### ``push();`` and ``pop();``
+### [``push();``](https://p5js.org/reference/#/p5/push) and [``pop();``](https://p5js.org/reference/#/p5/pop)
 
+Sort of similar to the way our HTML file uses tags like ``<body>`` content ``</body>``, [``push();``](https://p5js.org/reference/#/p5/push) and [``pop();``](https://p5js.org/reference/#/p5/pop) are like beginnings and endings to a any p5js specific style attributes that we change. The unusual thing about these two built-in functions is that they have to be used together (one does nothing without the other). In p5js, [``push();``](https://p5js.org/reference/#/p5/push) marks the beginning, whereas [``pop();``](https://p5js.org/reference/#/p5/pop) delineates the end of our styling. 
 
 ```javascript
 function setup(){
@@ -411,3 +414,5 @@ function draw(){
 
 }
 ```
+
+This usage of push() and pop() is similar to how function "scope" works in javascript, which is what we'll talk about in the next section.
