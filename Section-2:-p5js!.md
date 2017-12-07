@@ -388,7 +388,7 @@ Note that when you apply one of these settings to our draw loop it will affect e
 
 ### [``push();``](https://p5js.org/reference/#/p5/push) and [``pop();``](https://p5js.org/reference/#/p5/pop)
 
-Sort of similar to the way our HTML file uses tags like ``<body>`` content ``</body>``, [``push();``](https://p5js.org/reference/#/p5/push) and [``pop();``](https://p5js.org/reference/#/p5/pop) are like beginnings and endings to a any p5js specific style attributes that we change. The unusual thing about these two built-in functions is that they have to be used together (one does nothing without the other). In p5js, [``push();``](https://p5js.org/reference/#/p5/push) marks the beginning, whereas [``pop();``](https://p5js.org/reference/#/p5/pop) delineates the end of our styling. 
+Sort of similar to the way our HTML file uses tags like ``<body>`` content ``</body>``, [``push();``](https://p5js.org/reference/#/p5/push) and [``pop();``](https://p5js.org/reference/#/p5/pop) are like beginnings and endings to any p5js specific style attributes that we change. The unusual thing about these two built-in functions is that they have to be used together (one does nothing without the other). In p5js, [``push();``](https://p5js.org/reference/#/p5/push) marks the beginning, whereas [``pop();``](https://p5js.org/reference/#/p5/pop) delineates the end of our styling. 
 
 ```javascript
 function setup(){
