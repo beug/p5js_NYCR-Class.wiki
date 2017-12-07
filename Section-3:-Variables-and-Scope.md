@@ -61,12 +61,12 @@ W3Schools Reference on [Javascript Data Types](https://www.w3schools.com/js/js_d
 To create a canvas that fills your webpage and stays in the background, add this to your code:
 
 ```javascript
-let canvas;  // declare canvas globally so you can use it everywhere
+var canvas;  // declare canvas globally so you can use it everywhere
 
 function setup() {
-	canvas = createCanvas(windowWidth, windowHeight);
-	canvas.position(0,0);           // put the canvas at the top
-	canvas.style('z-index', '-1');  // put it behind the page content
+  canvas = createCanvas(windowWidth, windowHeight);
+  canvas.position(0,0);           // put the canvas at the top
+  canvas.style('z-index', '-1');  // put it behind the page content
 }
 ```
 
