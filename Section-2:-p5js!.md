@@ -199,7 +199,7 @@ Now that we've talked about axis, naturally we need to cut straight to mouse pos
 
 TODO: insert image
 
-### Section 2d debugging with console.log()
+## Section 2d: debugging with console.log()
 In order to get a glimpse under the hood and see these numbers in action, we can use some of javascript's built-in debugging tools. The single most important debugging tool that you have at your fingertips is: ``console.log();``
 
 Adding ``console.log("something");`` into our draw loop will print the word _something_ over and over again in the console. 
