@@ -26,8 +26,8 @@ Because p5js is javascript, we get to use javascript syntax for declaring and us
 * __Data Types__
 W3Schools Reference on [Javascript Data Types](https://www.w3schools.com/js/js_datatypes.asp)
   * intergers: can be any whole number, no decimals, we can declare them as such:
-     * ``var x = 2;`` ``var year = 1984;`` 
-     * ``let y = 5;`` ``let year = 300;`` 
+     * ``var x = 2;`` ``var some_year = 1983;`` 
+     * ``let y = 5;`` ``let some_year = 300;`` 
      * ``const z = 26;`` ``const my_favorite_number = 711;``
   * float: can be any number, with decimal places ``var/let/const x = 23.97``
   * string: can be any letter/character or phrase/characters **Note the quotation marks around the contents when we declare strings below** 
