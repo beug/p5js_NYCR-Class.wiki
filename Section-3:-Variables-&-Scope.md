@@ -154,7 +154,8 @@ let my_html = "<div id='my_div'>
 var s = "37"
 ```
 
-There are many horrible truths about javascript, and unexpected things from combining types is one of them.
+### Beware when using strings and numbers together:
+There are many horrible truths about javascript, and unexpected things happening by combining types is one of them.
 
 take for example the following code:
 
@@ -175,6 +176,8 @@ function draw(){
 the console will produce the following output:
 >       3747
 >       1739
+
+In the case of the first output, javascript assumes we want to recast ``my_number`` to a string and concatenate it with ``my_string`` [37][47]. But when multiplying, it recasts the ``my_string`` to a number and multiplies it with ``my_number`` giving us the new number: ``1,739``. Don't worry – you are right to be confused and angry.
 
 #### Boolean (AKA True or False)
 boolean: True or False statements – we'll talk more about these.
