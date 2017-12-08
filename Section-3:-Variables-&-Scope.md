@@ -170,6 +170,7 @@ function draw(){
     console.log(my_number*my_string);
     noLoop();   
 }
+```
 
 the console will produce the following output:
 >       3747
