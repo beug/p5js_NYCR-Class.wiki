@@ -106,34 +106,87 @@ The reason for this is because when we declare ``let y = "ninety-nine";`` in ``s
 	
 ## Section 3c: Data Types
 #### W3Schools Full Reference on [Javascript Data Types](https://www.w3schools.com/js/js_datatypes.asp)
-#### Interger
-Intergers can be any whole number, no decimals, we can declare them as such:
-     * ``var x = 2;`` ``var some_year = 1983;`` 
-     * ``let y = 5;`` ``let some_year = 300;`` 
-     * ``const z = 26;`` ``const my_favorite_number = 711;``
-     * they can also be negative ``var my_other_favorite = -7;``
-#### Float
-Float is short for floating-point is can be any number, including decimal places 
-     * ``var/let/const x = 23.97`` 
-     * ``var short_pi = 3.14159265359`` 
-  * string: can be any letter/character or phrase/characters **Note the quotation marks around the contents when we declare strings below** 
-     * ``var s = "a"`` or  ``let message = "Hello World!"``
-     * ``"<div id='my_div'>
+
+#### [Numbers](https://www.w3schools.com/js/js_numbers.asp)
+
+JavaScript numbers are always stored as double precision floating point numbers – this means they can have decimals or not. This is different from most other languages that define ``int`` and ``float`` as two different things, but in javascript land... it is a lot more loosey goose.
+
+```javascript
+//all of the variables below are whole numbers
+
+var x = 2;
+var some_year = 1983; 
+
+let y = 5;
+let another_year = 1300;
+
+const Z = 26;
+const MY_FAVORITE_NUMBER = 711;
+
+//they can be negative numbers
+var OTHER_FAVORITE_NUM = -7;
+
+//they can also be decimals
+
+var a_decimal_value = 23.97;
+let a_radio_station = 107.7;
+const A_COOL_NUMBER = 1.0;
+
+//you can go fairly deep in decimal places (~17 places) 
+var short_pi = 3.14159265359
+//also can be negative numbers
+var neg_pi = -3.14159265359
+```
+
+#### Strings
+A string: can be any letter/character or phrase/characters **Note the quotation marks around the contents when we declare strings below** 
+
+```javascript
+var s = "a"
+let message = "Hello World!"
+
+let my_html = "<div id='my_div'>
         	  <p>Hello World!</p> 
         	  <p>My favorite color is green!</p>
-        	</div>"``
-          * tricky thing to note, is that a string can be a number: ``var s = "37"``
-         * even trickier, if you use math on an interger and a string, javascript will treat the number as a string.
-  * boolean: True or False statements – we'll talk more about these.
-  
+        	</div>"
 
->>>     var logical_test_1 = "true";	//string that will return true if tested
->>>     var logical_test_2 = 1;		//integer that will return true if tested
->>>     var logical_test_3 = true;	//bool that will return true if tested
->>>     var logical_test_4 = "false";	//string that will return false if tested
->>>     var logical_test_5 = 0;		//integer that will return false if tested
->>>     var logical_test_6 = false;	//bool that will return false if tested
-	
+//tricky thing to note, is that a string can be a number: 
+var s = "37"
+```
+
+There are many horrible truths about javascript, and unexpected things from combining types is one of them.
+
+take for example the following code:
+```
+```
+function setup(){      
+}
+
+function draw(){
+    let my_number = 37;
+    let my_string = "47";
+    
+    console.log(my_number+my_string);
+    console.log(my_number*my_string);
+    noLoop();   
+}
+
+the console will produce the following output:
+>       3747
+>       1739
+
+#### Boolean (AKA True or False)
+boolean: True or False statements – we'll talk more about these.
+  
+```javascript
+var logical_test_1 = "true";	//string that will return true if tested
+var logical_test_2 = 1;		//integer that will return true if tested
+var logical_test_3 = true;	//bool that will return true if tested
+var logical_test_4 = "false";	//string that will return false if tested
+var logical_test_5 = 0;		//integer that will return false if tested
+var logical_test_6 = false;	//bool that will return false if tested
+```
+
   * arrays
 * __how the DOM intereperets__
 
