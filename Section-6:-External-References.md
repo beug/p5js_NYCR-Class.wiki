@@ -5,7 +5,7 @@
 * [Gene Cogan's Examples](http://genekogan.com/code/p5js-transformations/)
 * [Robert Cook's physics tutorial](http://professorcook.org/CHAPphysics.pdf)
 
-#### Working with p5js Libraries
+#### Working with [p5js Libraries](https://p5js.org/libraries/)
   * [p5play Library Official examples](http://p5play.molleindustria.org/examples/index.html)
   * [Allison Parrish's Class on p5.play](http://creative-coding.decontextualize.com/making-games-with-p5-play/)
 
