@@ -16,12 +16,41 @@ Because p5js is javascript, we get to use javascript syntax for declaring and us
   * const
   	 * Const is kind of a special variable that we may not use very much in this class. Unlike var and let, once defined, const is not updatable. These are special variables that if we know that for some reason we always want to define use a fixed value by name we can. 	
 
-| declaration   | name of variable | = | value to be stored |
+| declaration   | name of variable | =           | value to be stored     |
 |---------------|------------------|-------------|------------------------|
-| var           | 	  x	            | =           |    99;                  |
-| let           |     y            | =           |    "ninty-nine";         |
-| const         |     z            | =           |     "99";               |
+| var           | 	  x	   | =           |    99;                 |
+| let           |     y            | =           |    "ninty-nine";       |
+| const         |     z            | =           |     "99";              |
 
+### Naming:
+We can name our variables anything we want, except things that are reserved by javascript, or p5js. It is impossible to know what all those things are – usually the debugger will complain if you've used something like ``year`` or ``pi``. 
+
+* You can use single letters (although there are only 26 of them so be careful)
+* You can use words if they are not reserved by the system
+* You can't use numbers by themselves, but you can include them
+
+> **Readability**
+>
+> Well-chosen identifiers make it significantly easier for developers and analysts to understand what the system is doing and how to fix or extend the source code to apply for new needs.
+>
+>For example, although the statement
+>
+> ``a = b * c;``
+> is syntactically correct, its purpose is not evident. Contrast this with:
+>
+> ``weekly_pay = hours_worked * pay_rate;``
+> which implies the intent and meaning of the source code, at least to those familiar with the context of the statement.
+_- [Wikipedia](https://en.wikipedia.org/wiki/Naming_convention_(programming)#Readability)_
+
+## Section 3b: The scope of the variable
+#### Global Scope
+
+When we declare a variable with global scope, that means we are giving every part of our program access to that variable. To define a variable with global scope, we use either ``var`` or ``const`` and we declare them outside of the ``setup()`` and ``draw()`` functions. Typically this is done at the top of the program for readability.
+
+#### Local Scope
+If we need to declare a variable inside of function, we absolutely can, and often we will need to. That is the time to use ``let`` as our declaration.
+
+Here's an example that is mostly complete, but it will break:
 
 ```javascript
 var x = 99;
@@ -29,15 +58,20 @@ const z = "99";
 
 function setup(){
   let y = "ninety-nine";
-  console.log(y);
+  console.log("y = " + y);
 }
 
 function draw(){
-  console.log(x);
-  console.log(y);
-  console.log(z);
+  console.log("x = " + x);
+  console.log("y = " + y);
+  console.log("z = " + z);
 }
 ```
+You should two lines of our program that output successfully like this:
+>     ninety-nine
+>     99
+
+Followed by an error like this:
 >     Uncaught ReferenceError: y is not defined
 >       at draw (section_3b.js:11)
 >       at p5.redraw (p5.js:50266)
@@ -45,14 +79,22 @@ function draw(){
 >       at p5.<anonymous> (p5.js:44812)
 >       at new p5 (p5.js:45103)
 >       at _globalInit (p5.js:46862)
+
+The reason for this is because when we declare ``let y = "ninety-nine";`` in ``setup()`` we only have access to it in ``setup()``. At line 11 when we try to print the value of y in the ``draw()`` loop, our code breaks because it doesn't have access to anything called y.
+
 	
-* __Data Types__
-W3Schools Reference on [Javascript Data Types](https://www.w3schools.com/js/js_datatypes.asp)
-  * intergers: can be any whole number, no decimals, we can declare them as such:
+## Section 3c: Data Types
+#### W3Schools Full Reference on [Javascript Data Types](https://www.w3schools.com/js/js_datatypes.asp)
+#### Interger
+Intergers can be any whole number, no decimals, we can declare them as such:
      * ``var x = 2;`` ``var some_year = 1983;`` 
      * ``let y = 5;`` ``let some_year = 300;`` 
      * ``const z = 26;`` ``const my_favorite_number = 711;``
-  * float: can be any number, with decimal places ``var/let/const x = 23.97``
+     * they can also be negative ``var my_other_favorite = -7;``
+#### Float
+Float is short for floating-point is can be any number, including decimal places 
+     * ``var/let/const x = 23.97`` 
+     * ``var short_pi = 3.14159265359`` 
   * string: can be any letter/character or phrase/characters **Note the quotation marks around the contents when we declare strings below** 
      * ``var s = "a"`` or  ``let message = "Hello World!"``
      * ``"<div id='my_div'>
@@ -64,20 +106,17 @@ W3Schools Reference on [Javascript Data Types](https://www.w3schools.com/js/js_d
   * boolean: True or False statements – we'll talk more about these.
   
 
->>>     var logical_test_1 = "true";	//string 
->>>     var logical_test_2 = 1;		//integer
->>>     var logical_test_3 = true;	//bool 
->>>     var logical_test_4 = "false";	//string 
->>>     var logical_test_5 = 0;		//integer 
->>>     var logical_test_6 = false;	//bool 
+>>>     var logical_test_1 = "true";	//string that will return true if tested
+>>>     var logical_test_2 = 1;		//integer that will return true if tested
+>>>     var logical_test_3 = true;	//bool that will return true if tested
+>>>     var logical_test_4 = "false";	//string that will return false if tested
+>>>     var logical_test_5 = 0;		//integer that will return false if tested
+>>>     var logical_test_6 = false;	//bool that will return false if tested
 	
   * arrays
 * __how the DOM intereperets__
 
-### Scope of Declaration
-* __global scope__
-  *  When we declare a variable with global scope, that means we are giving every part of our program access to that variable. 
-* __local scope__
+
 
 ### Why be restricted? Full Page Canvas as Background
 
