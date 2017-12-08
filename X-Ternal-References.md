@@ -7,3 +7,4 @@
 * [Robert Cook's physics tutorial](http://professorcook.org/CHAPphysics.pdf)
 * a seemingly endless supply of resources from the [p5js github wiki](https://github.com/processing/p5.js/wiki/Education)
 	* [Javascript Basics for p5js](https://github.com/processing/p5.js/wiki/JavaScript-basics)
+        * [DOM Manipulation/Events with p5js](https://github.com/processing/p5.js/wiki/Intro-to-DOM-manipulation-and-events)
