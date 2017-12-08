@@ -1,6 +1,7 @@
 ## Section 5: ``while()`` and ``for()`` Loops
 
 ###Section 5.a: ``while(){  }``
+
 Similar to ``if()``, ``while()`` will also provide a conditional check against a logic condition. The difference is that with ``if()`` the check only happens as the code passes by the if statement in our draw loop, and excecutes whatever happens in that code block or whatever is in the else block depending on which conditions are met. Afterward, it continues on through the code that comes after those blocks if there is any, and eventually when it reaches the end of the ``draw()`` loop it starts over at the beginning of the ``draw()`` loop. 
 
 On the otherhand with ``while()``, as long as the condition that we are checking are met, a ``while()`` loop will continue indefinitely, preventing any code outside of the scope of the ``while()`` block from excecuting. If the condition never changes, the program can be trapped forever. Sometimes you want this, but it can be a very serious pitfall. 
