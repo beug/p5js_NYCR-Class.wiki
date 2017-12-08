@@ -38,13 +38,13 @@ function draw(){
   console.log(z);
 }
 ```
->   Uncaught ReferenceError: y is not defined
->    at draw (section_3b.js:11)
->    at p5.redraw (p5.js:50266)
->    at p5.<anonymous> (p5.js:44917)
->    at p5.<anonymous> (p5.js:44812)
->    at new p5 (p5.js:45103)
->    at _globalInit (p5.js:46862)
+>     Uncaught ReferenceError: y is not defined
+>       at draw (section_3b.js:11)
+>       at p5.redraw (p5.js:50266)
+>       at p5.<anonymous> (p5.js:44917)
+>       at p5.<anonymous> (p5.js:44812)
+>       at new p5 (p5.js:45103)
+>       at _globalInit (p5.js:46862)
 	
 * __Data Types__
 W3Schools Reference on [Javascript Data Types](https://www.w3schools.com/js/js_datatypes.asp)
