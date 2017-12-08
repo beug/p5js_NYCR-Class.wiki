@@ -164,7 +164,7 @@ In order for this to work however, we need to add the DOM library to our project
   <head>
     <title>Snippets!</title>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/0.5.15/p5.js"></script>
-	<script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/0.5.16/addons/p5.dom.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/0.5.16/addons/p5.dom.js"></script>
     <link href="style.css" rel="stylesheet">
   </head>
 ```
