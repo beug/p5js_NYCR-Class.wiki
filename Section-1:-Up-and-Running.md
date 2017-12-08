@@ -77,13 +77,13 @@ For the things inside the ``<body> </body>`` tags, we refer to them as "elements
 Further reading on [the DOM](https://github.com/processing/p5.js/wiki/Intro-to-DOM-manipulation-and-events) as it relates to p5js
 
 ### Loading in the browser
-####instructions for brackets
+#### instructions for brackets
 
 1. copy and paste the above code into your index.html file and save it
 2. Click the little lightning bolt on the top right to launch this page in a web-browser.
 3. Notice the address at the top will be something like: ``http://127.0.0.1:56052/section_1/index.html``
 
-####instructions for another code editor
+#### instructions for another code editor
 1. copy and paste the above code into your index.html file and save it
 2. find the path to this file (e.g. ``Users/path/to/your/folder/index.html``
 * open the browser of your choice
