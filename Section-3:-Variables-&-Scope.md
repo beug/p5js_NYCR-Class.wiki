@@ -1,14 +1,15 @@
-## Section 3: Variables / Scope
-### Variables
-We've talked about some built in variables that we have available to us, but wouldn't it be neat if we could make our own variables? Turns out we can. Variables are a way that we can reserve a small part of the computer's memory to store data. We reserve a name for it in our program so that we can either refer back to it, and in some cases even modify it's value later on. TODO (make this section actually factual)
+## Section 3a Variables for storage, reuse, and more
+We've talked about some built in variables that we have available to us, but wouldn't it be neat if we could make our own variables? Turns out we can. Variables are a way that we can reserve a small part of the computer's memory to store data. We reserve a name for it in our program so that we can either refer back to it, and in some cases even modify it's value later on. 
 
 > In computer programming, a variable or scalar is a storage location paired with an associated symbolic name (an identifier), which contains some known or unknown quantity of information referred to as a value. The variable name is the usual way to reference the stored value; this separation of name and content allows the name to be used independently of the exact information it represents. The identifier in computer source code can be bound to a value during run time, and the value of the variable may thus change during the course of program execution.
 >
-Variables in programming may not directly correspond to the concept of variables in mathematics. The value of a computing variable is not necessarily part of an equation or formula as in mathematics. In computing, a variable may be employed in a repetitive process — assigned a value in one place, then used elsewhere, then reassigned a new value and used again in the same way (see iteration). Variables in computer programming are frequently given long names to make them relatively descriptive of their use, whereas variables in mathematics often have terse, one- or two-character names for brevity in transcription and manipulation. _- [Wikipedia](https://en.wikipedia.org/wiki/Variable_(computer_science))_
+> Variables in programming may not directly correspond to the concept of variables in mathematics. The value of a computing variable is not necessarily part of an equation or formula as in mathematics. In computing, a variable may be employed in a repetitive process — assigned a value in one place, then used elsewhere, then reassigned a new value and used again in the same way (see iteration). Variables in computer programming are frequently given long names to make them relatively descriptive of their use, whereas variables in mathematics often have terse, one- or two-character names for brevity in transcription and manipulation. _- [Wikipedia](https://en.wikipedia.org/wiki/Variable_(computer_science))_
 
 Because p5js is javascript, we get to use javascript syntax for declaring and using our variables. Something that is unique to scripting languages like javascript is that when we declare variables, we don't necessarily have to worry about what data type the variable is. 
 
-* __Declarations__
+### Declarations
+
+To create a new variable we have to declare it, much the same way that we declare our setup and draw functions. 
   * var 
      * var is for declaring variables of any type in the global scope of our program – this means anywhere outside of our ``setup()`` and ``draw()`` functions as well as any functions that we might create on our own.	
   * let
@@ -16,9 +17,11 @@ Because p5js is javascript, we get to use javascript syntax for declaring and us
   * const
   	 * Const is kind of a special variable that we may not use very much in this class. Unlike var and let, once defined, const is not updatable. These are special variables that if we know that for some reason we always want to define use a fixed value by name we can. 	
 
+We declare our variables, and then we use the equal symbol to tell the computer that we want the variable to hold that particular value. This is different than a logical equals which we'll talk about in the next section.
+
 | declaration   | name of variable | =           | value to be stored     |
 |---------------|------------------|-------------|------------------------|
-| var           | 	  x	   | =           |    99;                 |
+| var           |     x	           | =           |    99;                 |
 | let           |     y            | =           |    "ninty-nine";       |
 | const         |     z            | =           |     "99";              |
 
