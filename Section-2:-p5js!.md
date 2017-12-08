@@ -6,7 +6,7 @@ Programming Examples: [https://p5js.org/examples/](https://p5js.org/examples/)
 Tutorials:
 [Daniel Shiffman wiling out on Youtube](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) <-- more resources like this at the end of the syllabus
 
-## 2a The Sketch
+## Section 2a: The Sketch
 A long standing tradition in the "Processing" ecosystem is the idea that a program is called a "sketch" 
 
 A sketch consists of a few basic functions that almost always need to be present. The syntax is still just like javascript, but these conventions actually come from Processing which is based in JAVA (which for reasons no one can explan, has little or NOTHING to do with javascript). There is probably a joke to be made here about computer programmers either liking coffee or Indonesia.
