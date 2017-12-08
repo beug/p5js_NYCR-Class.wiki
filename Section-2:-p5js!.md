@@ -1,5 +1,5 @@
 ## Section 2: p5js! (FINALLY!)
-**Language Reference: [https://p5js.org/reference](https://p5js.org/reference/)** <-- this is the most important resource for learning p5js. So important in fact, you will probably whitness me having to look stuff up in here during this class!
+**Language Reference: [https://p5js.org/reference](https://p5js.org/reference/)** <-- this is the most important resource for learning p5js. So important in fact, you will probably witness me having to look stuff up in here during this class!
 
 Programming Examples: [https://p5js.org/examples/](https://p5js.org/examples/)
 
@@ -7,7 +7,6 @@ Tutorials:
 [Daniel Shiffman wiling out on Youtube](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) <-- more resources like this at the end of the syllabus
 
 ## 2a The Sketch
----
 A long standing tradition in the "Processing" ecosystem is the idea that a program is called a "sketch" 
 
 A sketch consists of a few basic functions that almost always need to be present. The syntax is still just like javascript, but these conventions actually come from Processing which is based in JAVA (which for reasons no one can explan, has little or NOTHING to do with javascript). There is probably a joke to be made here about computer programmers either liking coffee or Indonesia.
@@ -50,7 +49,7 @@ function draw(){
 
 ```
 
-### The *function*[``setup()``](https://p5js.org/reference/#/p5/setup)
+### The *function* [``setup()``](https://p5js.org/reference/#/p5/setup)
 This code gets excecuted sequentially (line by line) exactly one time. When it has finished excecuting every line between the curly braces, it moves on to ``draw() ``
 
 ```javascript
@@ -60,7 +59,7 @@ function setup(){
 ```
 When it has finished excecuting every line between the curly braces, it moves on to ``draw()`` where it will stay (most of the time forever)
 
-### The *function*[``draw()``](https://p5js.org/reference/#/p5/draw)
+### The *function* [``draw()``](https://p5js.org/reference/#/p5/draw)
 ```javascript
 function draw(){
   //the bulk of your code gets executed here, rinse, repeat
@@ -80,7 +79,6 @@ When we start a line with the word *``function``* we are declaring to javascript
 
 
 ## Section 2b Canvas
----
 
 By default, a p5js sketch will add a canvas element the body of our HTML. Unfortunately it's not very generous with the canvas size and it defaults to 100 pixels x 100 pixels.
 
@@ -164,8 +162,8 @@ running this code should show our display our grey html background, and our new 
 
 Try changing the numerical values in ``createCanvas(640, 480, P2D);`` and see what happens in the browser. We'll talk more about [``background();``](https://p5js.org/reference/#/p5/background) in another section.
 
-### Section 2c: OMG can we plz draw something already!?!
----
+## Section 2c: OMG can we plz draw something already!?!
+
 There are a number of built in shape functions, let's start with an old favorite, the [``ellipse();``](https://p5js.org/reference/#/p5/ellipse) which, like all the other things we've seen so far in p5js is a function, and like createCanvas it has already been declared in our framework file and it also takes four arguments: x location, y location, width, and height. 
 
 | Name of function |( arguments )| 
@@ -235,7 +233,8 @@ you should see output like this:
 
 
 
-### Section 2e: Bare Bones Interactivity!
+## Section 2e: Bare Bones Interactivity!
+
 Now for for our first foray into an interactive sketch. You can remove the console.log() line now that we've seen what our program is doing when we print mouseX and mouseY.  
 
 Since the first two arguments of our ``ellipse(x, y, width, height)``, are the x and y axis  locations that the sketch will draw our ellipse, if we update those to be ``ellipse(mouseX, mouseY, 100, 100);`` our ellipse should be redrawn wherever the mouse goes.
@@ -291,6 +290,7 @@ function draw(){
 ```
 
 ## Section 2f Let's make some maths!
+
 ### Basic arithmatic operations:
 
 * ``+`` addition
@@ -380,8 +380,6 @@ These are a few more functions that allow you to control the fill color, the col
 |[``strokeWeight();``](https://p5js.org/reference/#/p5/strokeWeight)|``number``| ``strokeWeight(4);``|any positive interger will determine the width of the outline in pixels|
 
 Note that when you apply one of these settings to our draw loop it will affect every other shape in the draw loop regardless of where it is. While that can be convenient if you want all your shapes to be the same color and have the same aspects of outline, you might not always want that. That's where [``push();``](https://p5js.org/reference/#/p5/push) and [``pop();``](https://p5js.org/reference/#/p5/pop) come in!
-
-
 
 
 ## Section 2 Bonus:[``push();``](https://p5js.org/reference/#/p5/push) and [``pop();``](https://p5js.org/reference/#/p5/pop)
