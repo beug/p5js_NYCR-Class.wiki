@@ -157,7 +157,7 @@ var s = "37"
 There are many horrible truths about javascript, and unexpected things from combining types is one of them.
 
 take for example the following code:
-```
+
 ```
 function setup(){      
 }
