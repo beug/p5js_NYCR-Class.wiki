@@ -21,7 +21,26 @@ Because p5js is javascript, we get to use javascript syntax for declaring and us
 | var           | 	  x	            | =           |    99;                  |
 | let           |     y            | =           |    "ninty-nine";         |
 | const         |     z            | =           |     "99";               |
-  
+
+
+```javascript
+var x = 99;
+const z = "99";
+
+function setup(){
+  let y = "ninety-nine";
+  console.log(y);
+}
+
+function draw(){
+  console.log(x);
+  console.log(y);
+  console.log(z);
+}
+
+
+
+```
  	
 * __Data Types__
 W3Schools Reference on [Javascript Data Types](https://www.w3schools.com/js/js_datatypes.asp)
