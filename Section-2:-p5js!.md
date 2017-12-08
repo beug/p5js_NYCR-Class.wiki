@@ -6,7 +6,7 @@ Programming Examples: [https://p5js.org/examples/](https://p5js.org/examples/)
 Tutorials:
 [Daniel Shiffman wiling out on Youtube](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) <-- more resources like this at the end of the syllabus
 
-### 2.a The Sketch
+### 2a The Sketch
 ---
 A long standing tradition in the "Processing" ecosystem is the idea that a program is called a "sketch" 
 
@@ -79,7 +79,9 @@ When we start a line with the word *``function``* we are declaring to javascript
 | *``function``*|[``draw``](https://p5js.org/reference/#/p5/draw)|``([none])`` | *code to be executed (looping indefinitely)*|
 
 
-### Canvas
+### Section 2b Canvas
+---
+
 By default, a p5js sketch will add a canvas element the body of our HTML. Unfortunately it's not very generous with the canvas size and it defaults to 100 pixels x 100 pixels.
 
 We can specify a few things in our setup function if we know them in advance. For example, if we know that we want our sketch to have a workspace of 640x480 pixels we can **call** the [``createCanvas();``](https://p5js.org/reference/#/p5/createCanvas) function as a line of code during our setup function. Similar to ``setup()`` and ``draw()``, ``createCanvas()`` is a function that was already defined in the p5js framework that into our html page. Unlike these previously discussed built-in functions,  ``createCanvas()`` **DOES** take arguments and since it has already been defined in the p5js framework, instead of declaring it, we execute it.
@@ -99,7 +101,7 @@ function draw(){
 
 }
 ```
-####Asking the browser to follow instructions
+#### Asking the browser to follow instructions
 When we ask the browser to [``createCanvas();``](https://p5js.org/reference/#/p5/createCanvas) we're explicitly asking it to complete this instruction. If we get it wrong, our sketch will not run correctly, and we should see an explaination of why in the console. 
 
 An example where we try to initialize createCanvas with things that p5js doesn't know about:
@@ -124,7 +126,7 @@ error message:
 
 another example, where we forget a closing parenthesis:
 
-```
+```javascript
 function setup(){
   createCanvas(640,480,P2D;
 }
@@ -136,11 +138,11 @@ function draw(){
 error message:
 >     > Uncaught SyntaxError: missing ) after argument list
 
-####The semicolon is very important!
+#### The semicolon is very important!
 Notice that there is a semicolon at the end of the new line of code that we've just written. This is a subtle bit of syntax that is very important, as it tells the compiler/interpereter/browser, that we've come to the end of an instruction. Each line of instruction  that we give computer should be ended with a semicolon. Unlike most languages, JavaScript will sometimes understand what you meant without a semicolon and let you get away with it without throwing an error, BUT in practice there should always be a semicolon at the end of a line inside or outside of a function block.
 
 
-####Bonus! draw a background to prove that we've properly instantiated a canvas:
+#### Bonus! draw a background to prove that we've properly instantiated a canvas:
 If we run this code as is, it will be valid, but we won't really see anything different on the page. To test this visually pretty quickly, we can use another function like the one's we've seen so far that will fill the entire background background of our canvas with a color value so that we can distingush it from the HTML page:
 
 | Name of function |(arguments)| example| Description|
@@ -162,7 +164,7 @@ running this code should show our display our grey html background, and our new 
 
 Try changing the numerical values in ``createCanvas(640, 480, P2D);`` and see what happens in the browser. We'll talk more about [``background();``](https://p5js.org/reference/#/p5/background) in another section.
 
-### 2.b: OMG can we plz draw something already!?!
+### Section 2c: OMG can we plz draw something already!?!
 ---
 There are a number of built in shape functions, let's start with an old favorite, the [``ellipse();``](https://p5js.org/reference/#/p5/ellipse) which, like all the other things we've seen so far in p5js is a function, and like createCanvas it has already been declared in our framework file and it also takes four arguments: x location, y location, width, and height. 
 
@@ -199,7 +201,7 @@ Now that we've talked about axis, naturally we need to cut straight to mouse pos
 
 TODO: insert image
 
-### console.log()
+### Section 2d debugging with console.log()
 In order to get a glimpse under the hood and see these numbers in action, we can use some of javascript's built-in debugging tools. The single most important debugging tool that you have at your fingertips is: ``console.log();``
 
 Adding ``console.log("something");`` into our draw loop will print the word _something_ over and over again in the console. 
@@ -215,9 +217,6 @@ __On a mac using safari:__
 * \-->Develope \-->Show JavaScript Console
 
 (you may have to enable the developer preferences in the advanced section)
-
-
-
 
 we can get some insight on how this works by adding ``console.log("mouseX = " + mouseX + " | mouseY = " +mouseY);`` to our draw loop. Now open the javascript console/debiugger and see what happens when you move the mouse around on the page.
 
@@ -236,7 +235,7 @@ you should see output like this:
 
 
 
-### Interactivity!
+### Section 2e: Bare Bones Interactivity!
 Now for for our first foray into an interactive sketch. You can remove the console.log() line now that we've seen what our program is doing when we print mouseX and mouseY.  
 
 Since the first two arguments of our ``ellipse(x, y, width, height)``, are the x and y axis  locations that the sketch will draw our ellipse, if we update those to be ``ellipse(mouseX, mouseY, 100, 100);`` our ellipse should be redrawn wherever the mouse goes.
@@ -274,6 +273,7 @@ function draw(){
 }
 
 ```
+#### Cheap Tricks
 
 A very cheap but useful trick is to use the alpha channel to only partially draw the background. See what happens when you reduce the last value in the background function we described to 20...
 
@@ -290,24 +290,22 @@ function draw(){
 
 ```
 
-Other things we can do with shapes
-
-
+## Section 2f Let's make some maths!
 ### Basic arithmatic operations:
 
 * ``+`` addition
 * ``-`` subtraction
 * ``*`` multiplication
 * ``/`` division
-* ``%`` modulo
+* ``%`` modulo (what is the remainder if ``n`` is divided by ``x``)
 
 ### Shorthand math
 * ``++`` add one shorthand
 * ``--`` subtract one shorthand
-* ``+=`` shorthand for add n to x 
-* ``-=`` shorthand for subtract n from x
+* ``+=`` shorthand for add ``n`` to ``x`` 
+* ``-=`` shorthand for subtract ``n`` from ``x``
 
-If we go back to our ``console.log()`` tool, we can use JavaScript to compute some things for us. Try out some math in your draw loop!
+If we go back to our ``console.log()`` tool, we can use JavaScript to compute some things for us. Try telling computer to maths in your draw loop!
 
 ``console.log(2017-1983);``
 > \> 34
@@ -315,7 +313,7 @@ If we go back to our ``console.log()`` tool, we can use JavaScript to compute so
 ``console.log(2*3*4-5*3)``
 > \> 9
 
-### Make computer do some math that is relevant to our sketch
+#### Make computer do maths that is more relevant to our sketch
 This is cool because we can employ math to calculate things that we're too lazy to do on our own (Pro Tip: this is most of the motivation behind most of computer programming). Let's start with something simple: center a shape on the the canvas using math. 
 
 Similar to ``mouseX`` and ``mouseY`` we have some other built-in variables at our disposal: ``width`` and ``height`` this is comes for free when we define our canvas object in the setup scope. We have access to these now, and we can do some math with them:
@@ -369,7 +367,7 @@ function draw(){
 ```
 
 
-### Shape Settings
+## Section 2g Shape Settings
 
 These are a few more functions that allow you to control the fill color, the color outline and the thickness of the outline. P5js gives us a multitude of ways to work with color and colorModes. For simplification I'm only outlining one method – RGB[A]
 
@@ -386,7 +384,7 @@ Note that when you apply one of these settings to our draw loop it will affect e
 
 
 
-### [``push();``](https://p5js.org/reference/#/p5/push) and [``pop();``](https://p5js.org/reference/#/p5/pop)
+## Section 2 Bonus:[``push();``](https://p5js.org/reference/#/p5/push) and [``pop();``](https://p5js.org/reference/#/p5/pop)
 
 Sort of similar to the way our HTML file uses tags like ``<body>`` content ``</body>``, [``push();``](https://p5js.org/reference/#/p5/push) and [``pop();``](https://p5js.org/reference/#/p5/pop) are like beginnings and endings to any p5js specific style attributes that we change. The unusual thing about these two built-in functions is that they have to be used together (one does nothing without the other). In p5js, [``push();``](https://p5js.org/reference/#/p5/push) marks the beginning, whereas [``pop();``](https://p5js.org/reference/#/p5/pop) delineates the end of our styling. 
 
