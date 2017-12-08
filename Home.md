@@ -14,4 +14,4 @@ This is a one-day introduction to the p5js web programming framework for javascr
 
 ---
 
-**Press onward to the [course syllabus...](/beug/p5js_NYCR-Class/wiki/Section-0:-Preamble)**
+**Press onward to the [course syllabus...](../../wiki/Section-0:-Preamble)**
