@@ -23,4 +23,4 @@
 
 * [Javascript Basics for p5js](https://github.com/processing/p5.js/wiki/JavaScript-basics)
 * [DOM Manipulation/Events with p5js](https://github.com/processing/p5.js/wiki/Intro-to-DOM-manipulation-and-events)
-* [A way larger list of resources](https://github.com/processing/p5.js/wiki/Education)
+* [A way larger list of education resources](https://github.com/processing/p5.js/wiki/Education)
