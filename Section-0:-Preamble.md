@@ -24,3 +24,6 @@ You put your content in HTML.  You describe how it should look (colors, highligh
 
 >JavaScript (/ˈdʒɑːvəˌskrɪpt/[6]), often abbreviated as JS, is a high-level, dynamic, weakly typed, prototype-based, multi-paradigm, and interpreted programming language.
 >_-[Wikipedia](https://en.wikipedia.org/wiki/JavaScript)_
+
+
+**Press onward to the [Section 1](../wiki/Section-1:-Preamble)**
