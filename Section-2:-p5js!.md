@@ -78,7 +78,7 @@ When we start a line with the word *``function``* we are declaring to javascript
 | *``function``*|[``draw``](https://p5js.org/reference/#/p5/draw)|``([none])`` | *code to be executed (looping indefinitely)*|
 
 
-## Section 2b Canvas
+## Section 2b: The Canvas
 
 By default, a p5js sketch will add a canvas element the body of our HTML. Unfortunately it's not very generous with the canvas size and it defaults to 100 pixels x 100 pixels.
 
