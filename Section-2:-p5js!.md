@@ -6,7 +6,7 @@ Programming Examples: [https://p5js.org/examples/](https://p5js.org/examples/)
 Tutorials:
 [Daniel Shiffman wiling out on Youtube](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) <-- more resources like this at the end of the syllabus
 
-### 2a The Sketch
+## 2a The Sketch
 ---
 A long standing tradition in the "Processing" ecosystem is the idea that a program is called a "sketch" 
 
@@ -79,7 +79,7 @@ When we start a line with the word *``function``* we are declaring to javascript
 | *``function``*|[``draw``](https://p5js.org/reference/#/p5/draw)|``([none])`` | *code to be executed (looping indefinitely)*|
 
 
-### Section 2b Canvas
+## Section 2b Canvas
 ---
 
 By default, a p5js sketch will add a canvas element the body of our HTML. Unfortunately it's not very generous with the canvas size and it defaults to 100 pixels x 100 pixels.
