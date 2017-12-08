@@ -184,11 +184,11 @@ function draw(){
 There are many shape primitives in p5js, here are a few examples to start with:
 
 | Name of function |( arguments )| Example | Description |
-|-------------------|-------------|---------|-------------|
-|[``ellipse();``](https://p5js.org/reference/#/p5/ellipse) |(x coordinate, y coordinate, width, height)| ``ellipse(50, 50, 100, 100);``| draw an ellipse on the canvas |
-|[``rect();``](https://p5js.org/reference/#/p5/rect)|(x coordinate, y coordinate, width, height)|``rect((50, 50, 100, 175);``| draw a rectangle on the canvas|
-|[``line();``](https://p5js.org/reference/#/p5/line)    |(x coordinate 1, y coordinate 1, x coordinate 2, y coordinate 2)|``line(10, 20, 30, 40);``| draw a line between to points on the canvas |
-|[``triangle();``](https://p5js.org/reference/#/p5/triangle)|(x1,y1,x2,y2,x3,y3)||
+|-----------|---------|-------------|-------------|
+|[``ellipse();``](https://p5js.org/reference/#/p5/ellipse) |(x, y, w, h)| ``ellipse(50, 50, 100, 100);``| draw an ellipse on the canvas |
+|[``rect();``](https://p5js.org/reference/#/p5/rect)|(x, y, w, h)|``rect(50, 50, 100, 175);``| draw a rectangle on the canvas|
+|[``line();``](https://p5js.org/reference/#/p5/line)    |(x1, y1, x2, y2)|``line(10, 20, 30, 40);``| draw a line between to points on the canvas |
+|[``triangle();``](https://p5js.org/reference/#/p5/triangle)|(x1,y1,x2,y2,x3,y3)|triangle(50, 50, 100, 20, 100, 120, 100);| three points, line in between them and fill|
 
 ### Now is probably a good time to talk about Axis
 
