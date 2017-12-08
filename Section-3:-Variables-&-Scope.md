@@ -17,7 +17,7 @@ To create a new variable we have to declare it, much the same way that we declar
   * const
   	 * Const is kind of a special variable that we may not use very much in this class. Unlike var and let, once defined, const is not updatable. These are special variables that if we know that for some reason we always want to define use a fixed value by name we can. 	
 
-We declare our variables, and then we use the equal symbol to tell the computer that we want the variable to hold that particular value. This is different than a logical equals which we'll talk about in the next section.
+We declare our variables, we give them a name, and then we use the equal symbol to tell the computer that we want the variable to hold that particular value. e.g. ``var x = 99;`` This is different than a logical equals which we'll talk about in the next section. It is also possible declare a variable for use later without setting a value – e.g. ``var x;``
 
 | declaration   | name of variable | =           | value to be stored     |
 |---------------|------------------|-------------|------------------------|
@@ -25,7 +25,7 @@ We declare our variables, and then we use the equal symbol to tell the computer 
 | let           |     y            | =           |    "ninty-nine";       |
 | const         |     z            | =           |     "99";              |
 
-### Naming:
+### Naming (is hard):
 We can name our variables anything we want, except things that are reserved by javascript, or p5js. It is impossible to know what all those things are – usually the debugger will complain if you've used something like ``year`` or ``pi``. 
 
 * You can use single letters (although there are only 26 of them so be careful)
@@ -49,6 +49,24 @@ _- [Wikipedia](https://en.wikipedia.org/wiki/Naming_convention_(programming)#Rea
 #### Global Scope
 
 When we declare a variable with global scope, that means we are giving every part of our program access to that variable. To define a variable with global scope, we use either ``var`` or ``const`` and we declare them outside of the ``setup()`` and ``draw()`` functions. Typically this is done at the top of the program for readability.
+
+```javascript
+//we assert that x is a variable that our entire program has access to
+var x;  
+
+function setup(){
+  //we assert that x should hold the value 99;
+  x = 99;
+}
+
+function draw(){
+  //we print the value of x;
+  console.log("x = " + x);
+  
+  //we increment the value of x;
+  x++;
+}
+```
 
 #### Local Scope
 If we need to declare a variable inside of function, we absolutely can, and often we will need to. That is the time to use ``let`` as our declaration.
@@ -135,7 +153,23 @@ function setup() {
 }
 ```
 
-### Section 3 Extra Credit: Commenting out
+In order for this to work however, we need to add the DOM library to our project. This is pretty easy – we just go back to our ``index.html`` page and add in this line:
+
+```
+<script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/0.5.16/addons/p5.dom.js"></script>
+```
+
+
+```html
+  <head>
+    <title>Snippets!</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/0.5.15/p5.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/0.5.16/addons/p5.dom.js"></script>
+    <link href="style.css" rel="stylesheet">
+  </head>
+```
+
+### Section 3 Bonus: Comments & Comment Blocks
 
 You may have noticed me doing this a little already... any time two slashes are used, everything after it will be commented out.
  
