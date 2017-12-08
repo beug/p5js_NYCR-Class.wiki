@@ -26,4 +26,4 @@ You put your content in HTML.  You describe how it should look (colors, highligh
 >_-[Wikipedia](https://en.wikipedia.org/wiki/JavaScript)_
 
 
-**Press onward to the [Section 1](../wiki/Section-1:-Preamble:-Up-and-Running)**
+**Press onward to the [Section 1](../wiki/Section-1:-Up-and-Running)**
