@@ -142,17 +142,15 @@ var neg_pi = -3.14159265359
 A string: can be any letter/character or phrase/characters **Note the quotation marks around the contents when we declare strings below** 
 
 ```javascript
-var s = "a"
-let message = "Hello World!"
+var s = "a";
+let message = "Hello World!";
 
-let my_html = "<div id='my_div'>
-        	  <p>Hello World!</p> 
-        	  <p>My favorite color is green!</p>
-        	</div>"
+let my_html = "<div id='my_div'><p>Hello World!</p><p>My favorite color is green!</p></div>";
 
 //tricky thing to note, is that a string can be a number: 
-var s = "37"
+var s = "37";
 ```
+For manipulating and processing strings, javascript has many built in methods that we can use. See the W3 Schools reference to read more about [string methods](https://www.w3schools.com/js/js_string_methods.asp).
 
 ### A warning about types: Beware when using strings and numbers together:
 Javascript is a "weakly typed" language. While that may sound like people with brittle and over-sensitive fingers are the ones who write it, that is not the case. Rather, it means that variable types are allowed to be combined in various ways. While other programming languages strongly enforce that you can't do things like combine a string and a number, in javascript you can – but you have to be careful.
@@ -187,7 +185,7 @@ var logical_test_1 = true;
 var logical_test_2 = false;
 ```
 
-Something to note here, another side effect of "weakly typed" language is that booleans can actually be represented by numbers or strings.
+The words ``true`` and ``false`` used without quotations are keywords, and are thus syntax highlighted. But, something to note here about "weakly typed" language is that using strings or numbers as booleans can often produce the same result. Booleans can actually be represented by numbers or strings. 
    
 ```javascript
 var logical_test_1 = "true";	//string that will return true if tested
@@ -199,25 +197,79 @@ var logical_test_6 = false;	//bool that will return false if tested
 ```
 
 
-### Arrays
+### [Arrays]():
 Arrays are variables that are more like a group of multiple variables, separated by commas. In JavaScript, 
 
 ```javascript
 var my_num_array = [0,1,2,3,4];
 var my_str_array = ["zero", "one", "two", "three", "four"];
 ```
+Arrays are wonderful things – by default, you can access any part of an by it's index. The most important thing to remember is that the indices start at number 0.  
 
+|index:|0|1|2|3|4|
+|---|---|---|---|---|---|
+|my_num_array|``0``|``1``|``2``|``3``|``4``|
+|my_str_array|``zero``|``one``|``two``|``three``|``four``|
 
 ```javascript
 let array_of_nums = [0,45,37,33,6,4];
 let array_of_strings = ["a", "b", "c", "lazy", "dog"];
 let array_of_nums_n_strings = [1, "bath", 300, "hats"];
-let multidimensional_array = [[1,2],[3,4],["hello world", "goodnight moon"]];
+let multidimensional_array = [[1,2],[3,4,5],["clam", "bake"]];
+```
+|index:|0|1|2|3|4|5|
+|---|---|---|---|---|---|---|
+|array_of_nums|``0``|``45``|``37``|``33``|``6``|``4``|
+|array_of_strings|``a``|``b``|``c``|``lazy``|``dog``||
+|array_of_nums_n_strings|``1``|``bath``|``300``|``hats``|||
+|multidimensional_array|*``array[1,2]``*|*``array[3,4,5]``*|*``array["clam", "bake"]``*||||
+
+To access a value at a specific index of an array, we use the variable name followed by the desired index in square brackets e.g. ``array_of_nums[4]`` (for the 5th index). Remember, indices start with 0. In this case we'd get a ``6`` back.
+
+```javascript
+console.log(array_of_nums_n_strings[1]);
 ```
 
-* __how the DOM intereperets__
+will output:
+```
+> bath
+```
 
+In this case "bath" is the value in the index that corresponds to 1.  
 
+```javascript
+console.log(array_of_nums_n_strings[1]);
+```
+
+will output:
+```
+> bath
+```
+
+If we try to access a value of an index that does not exist, our program will return: ``undefined``
+
+```javascript
+console.log(array_of_nums_n_strings[5]);
+```
+
+will output:
+```
+> undefined
+```
+
+if we want to access a single value in a multidimensional array the syntax is as follows:
+``multidimensional_array[1][0]``, where the first number in brackets is will return the value of the outer index (which will be an array), and the second number in brackets will return the value of the inner index.
+
+```javascript
+let multidimensional_array = [[1,2],[3,4,5],["clam", "bake"]];
+console.log(multidimensional_array[1][1]); //we want to access that number four
+console.log(multidimensional_array[2][0]); //we want to access that clam
+```
+output:
+```
+> 4
+> clam
+```
 
 ### Why be restricted? Full Page Canvas as Background
 
