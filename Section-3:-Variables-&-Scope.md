@@ -15,7 +15,7 @@ To create a new variable we have to declare it, much the same way that we declar
   * let
      * let is the same as var, but it is for declaring variabes *inside* local functions – meaning, if we declare a variable inside of the draw loop, it is important to declare it using let instead of var. We'll go into this in more detail in the next section. 
   * const
-  	 * Const is kind of a special variable that we may not use very much in this class. Unlike var and let, once defined, const is not updatable. These are special variables that if we know that for some reason we always want to define use a fixed value by name we can. 	
+  	 * Const (short for constant not constable) is kind of a special variable that we may not use very much in this class. Unlike var and let, once defined, const is not updatable. These are special variables that if we know that for some reason we always want to define use a fixed value by name we can. 	
 
 We declare our variables, we give them a name, and then we use the equal symbol to tell the computer that we want the variable to hold that particular value. e.g. ``var x = 99;`` This is different than a logical equals which we'll talk about in the next section. It is also possible declare a variable for use later without setting a value – e.g. ``var x;``
 
@@ -26,7 +26,7 @@ We declare our variables, we give them a name, and then we use the equal symbol 
 | const         |     z            | =           |     "99";              |
 
 ### Naming (is hard):
-We can name our variables anything we want, except things that are reserved by javascript, or p5js. It is impossible to know what all those things are – usually the debugger will complain if you've used something like ``year`` or ``pi``. 
+We can name our variables anything we want, except things that are reserved by javascript, or p5js. It is impossible to know what all those things are – usually the debugger will complain if you've used something like ``year`` - which is used by javascript, or ``PI`` which is a const in p5Js.
 
 * You can use single letters (although there are only 26 of them so be careful)
 * You can use words if they are not reserved by the system
@@ -55,12 +55,12 @@ When we declare a variable with global scope, that means we are giving every par
 var x;  
 
 function setup(){
-  //we assert that x should hold the value 99;
+  //we establish that x should hold the value 99;
   x = 99;
 }
 
 function draw(){
-  //we print the value of x;
+  //we print the value currently held in memory by x;
   console.log("x = " + x);
   
   //we increment the value of x;
@@ -68,7 +68,7 @@ function draw(){
 }
 ```
 
-### Local Scope
+### Local Scope of Varaibles
 If we need to declare a variable inside of function, we absolutely can, and often we will need to. That is the time to use ``let`` as our declaration.
 
 Here's an example that is mostly complete, but it will break:
@@ -102,6 +102,7 @@ Followed by an error like this:
 >       at _globalInit (p5.js:46862)
 
 The reason for this is because when we declare ``let y = "ninety-nine";`` in ``setup()`` we only have access to it in ``setup()``. At line 11 when we try to print the value of y in the ``draw()`` loop, our code breaks because it doesn't have access to anything called y.
+
 
 	
 ## Section 3c: Data Types
@@ -137,10 +138,31 @@ var short_pi = 3.14159265359
 //also can be negative numbers
 var neg_pi = -3.14159265359
 ```
-### Okay but what do I need a variable for?
+### Okay but what on earth do I need a variable for?
 The answer is most likely everything. We've been using numbers a lot so far, and we've been able to produce some pretty nifty results. But for even niftier results we can replace the hard coded numbers with variables, so that we can change them over time, or not have to remember them. In theory at least, this has the added benefit of making our code easier to understand if someone else is looking at.
 
-For the most basic example 
+For a simple example:
+
+```javascript
+
+var line_x = 45;
+var line_y = 45;
+
+function setup(){
+  createCanvas(640,480);    
+}
+
+function draw(){ 
+    background(255);
+
+    line(0, line_x, line_y, 0);
+    
+    line_x++;
+    line_y++;
+}
+
+```
+### Other types of variables:
 
 ### [Strings](https://www.w3schools.com/js/js_strings.asp):
 A string: can be any letter/character or phrase/characters **Note the quotation marks around the contents when we declare strings below** 
@@ -155,6 +177,26 @@ let my_html = "<div id='my_div'><p>Hello World!</p><p>My favorite color is green
 var s = "37";
 ```
 For manipulating and processing strings, javascript has many built in methods that we can use. See the W3 Schools reference to read more about [string methods](https://www.w3schools.com/js/js_string_methods.asp).
+
+Nifty thing about strings is that we can use them for writing text to the screen. To do this we just load a string into ``text(string, x, y, width of box, height of box);``, followed by some x and y coordinates, and optionally sizes for a text box if we want text to wrap. We can control the size of the text with ``textSize(30)`` and just like shapes, we can give it a fill color. 
+
+```javascript
+var my_string = "Hello Word! You are also a picture of a word!"
+
+function setup(){
+  createCanvas(640, 480, P2D);
+}
+
+function draw(){
+  background(0,255,200);
+  textSize(30);
+  fill(255, 0, 255);
+  translate(width/2, height/2);    
+  rotate(frameCount * 0.01);
+  text(my_string, -100, -100, 200, 200);
+}
+```
+Just for fun I've tacked on a ``translate();`` and ``rotate();`` function that we will discuss more further in.
 
 ### A warning about types: Beware when using strings and numbers together:
 Javascript is a "weakly typed" language. While that may sound like people with brittle and over-sensitive fingers are the ones who write it, that is not the case. Rather, it means that variable types are allowed to be combined in various ways. While other programming languages strongly enforce that you can't do things like combine a string and a number, in javascript you can – but you have to be careful.
@@ -235,6 +277,7 @@ console.log(array_of_nums_n_strings[1]);
 ```
 
 will output:
+
 ```
 > bath
 ```
@@ -246,6 +289,7 @@ console.log(array_of_nums_n_strings[1]);
 ```
 
 will output:
+
 ```
 > bath
 ```
@@ -257,8 +301,11 @@ console.log(array_of_nums_n_strings[5]);
 ```
 
 will output:
+
+
 ```
 > undefined
+
 ```
 
 if we want to access a single value in a multidimensional array the syntax is as follows:
@@ -270,22 +317,60 @@ console.log(multidimensional_array[1][1]); //we want to access that number four
 console.log(multidimensional_array[2][0]); //we want to access that clam
 ```
 output:
+
 ```
 > 4
 > clam
 ```
 
-## Section 3d: Let's use some variables starting to make a full page canvas
+Like Strings, Arrays also have a great many [methods available](https://www.w3schools.com/js/js_array_methods.asp) in javascript.
+
+## Section 3d: Use Variable starting to make a full page canvas
 
 To create a canvas that fills your webpage and stays in the background, add this to your code:
 
 ```javascript
 var canvas;  // declare canvas globally so you can use it everywhere
+var x = 1; 
+var rect_width = 50;
+var rect_height = 50;
+var my_string = "how many licks does it take to get to the center of the earth?";
 
 function setup() {
   canvas = createCanvas(windowWidth, windowHeight);
+  //these features require the DOM Library which are added to the index.html file
   canvas.position(0,0);           // put the canvas at the top
   canvas.style('z-index', '-1');  // put it behind the page content
+}
+
+function draw() {
+  let y = height/2;
+  background(255,0, 200, 20);
+
+  push();  
+    fill(0,0,255);
+    stroke(0);
+    strokeWeight(10);
+    rect(x-rect_width, y-rect_height, rect_width, rect_height);
+  pop();
+   
+  push();    
+    noFill();
+    stroke(200,255,0);
+    strokeWeight(20);
+    ellipse(mouseX, mouseY, 100, 100);
+  pop();
+    
+  push();
+    textSize(100);
+    fill(50, 150, 255);
+    translate(width/2+mouseX-width/2, height/2);    
+    rotate(frameCount * 0.01);
+    text(my_string, -400, -400, 800, 800);
+  pop();
+    
+  x++;
+  y++;
 }
 ```
 
@@ -303,29 +388,4 @@ here in the <head> section of our page, right after we load our p5js file
     <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/0.5.16/addons/p5.dom.js"></script>
     <link href="style.css" rel="stylesheet">
   </head>
-```
-
-### Section 3 Bonus: Comments & Comment Blocks
-
-You may have noticed me doing this a little already... any time two slashes are used, everything after it will be commented out.
- 
-* ``//this is a comment`` it could also look like this: ``//var my_variable = 100;``
-* ``var my_variable = 400; //this is a comment that starts after valid code``
-* comments can also span multiple lines:
-
-```javascript
-var my_variable = "I am a string, not a comment!";
-
-/*  <-- begins a comment block
-   anything
-      in 
-        here 
-          is 
-            a
-              comment!  
-                nothing will get excecuted here.                 
-ends the comment --> */
-
-var my_other_variable = "I am totally variable!";
-
 ```

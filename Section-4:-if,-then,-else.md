@@ -4,10 +4,10 @@ If statements are much like functions. They take some conditional arguments and 
 
 so far we've seen arguments to 
 
-###Booleans
+### Booleans
 Boolean logic is based on the idea of a binary difference between zero and one. Or in more english like logical terms a test of "true" and "false"
 
-###Comparison Operators
+### Comparison Operators
 Unlike when we set a variable using the = symbol, when we ask our browser to evaluate if two values are equal to each other we use ==.
 
 * ``==`` equals
@@ -19,7 +19,7 @@ Unlike when we set a variable using the = symbol, when we ask our browser to eva
 
 [W3 Schools more complete reference](https://www.w3schools.com/js/js_comparisons.asp)
 
-###``if(){}``
+### ``if(){}``
 When we write an if statement, it sort of looks like the *function* declarations that we've seen so far (except without the word *function* in front of it).
 
 if statements can go inside your setup or your draw loop, depending on how you want them to behave.
@@ -127,7 +127,7 @@ if(x < width/2){
 ```
 Side note... for best results, don't call ``background()`` anywhere else in the script.
 
-####multiple if() statements before an else clause
+#### multiple if() statements before an else clause
 
 Futhermore, we can check *multiple* conditions in a myriad of ways
 
@@ -145,9 +145,9 @@ Although it's not terribly common to have lots and lots, it is possible to have 
 
 Also, depending on what conditions you are checking, the second if statement may happen if both conditions are true, OR if only the second condition is true. This is great, except in cases where you may want to be explicit about whether the first condition is met and/or the second condition is met.
 
-###Logic Operators for multiple conditions ``if(condition_1 && condition_2)``
+### Logic Operators for multiple conditions ``if(condition_1 && condition_2)``
 
-####Logic Operators
+#### Logic Operators
 
 * ``&&`` and
 * ``||`` or
