@@ -107,7 +107,7 @@ The reason for this is because when we declare ``let y = "ninety-nine";`` in ``s
 ## Section 3c: Data Types
 ### W3Schools Full Reference on [Javascript Data Types](https://www.w3schools.com/js/js_datatypes.asp)
 
-### [Numbers](https://www.w3schools.com/js/js_numbers.asp)
+### [Numbers](https://www.w3schools.com/js/js_numbers.asp):
 
 JavaScript numbers are always stored as double precision floating point numbers – this means they can have decimals or not. This is different from most other languages that define ``int`` and ``float`` as two different things, but in javascript land... it is a lot more loosey goose.
 
@@ -138,7 +138,7 @@ var short_pi = 3.14159265359
 var neg_pi = -3.14159265359
 ```
 
-### Strings:
+### [Strings](https://www.w3schools.com/js/js_strings.asp):
 A string: can be any letter/character or phrase/characters **Note the quotation marks around the contents when we declare strings below** 
 
 ```javascript
@@ -154,8 +154,8 @@ let my_html = "<div id='my_div'>
 var s = "37"
 ```
 
-### Beware when using strings and numbers together:
-There are many horrible truths about javascript, and unexpected things happening by combining types is one of them.
+### A warning about types: Beware when using strings and numbers together:
+Javascript is a "weakly typed" language. While that may sound like people with brittle and over-sensitive fingers are the ones who write it, that is not the case. Rather, it means that variable types are allowed to be combined in various ways. While other programming languages strongly enforce that you can't do things like combine a string and a number, in javascript you can – but you have to be careful.
 
 take for example the following code:
 
@@ -180,16 +180,24 @@ the console will produce the following output:
 In the case of the first output, javascript assumes we want to recast ``my_number`` to a string and concatenate it with ``my_string`` creating a new string: [37][47]. But when we use the multiply operator, it recasts the ``my_string`` to a number and multiplies it with ``my_number`` giving us the new number: ``1,739``. Don't worry – you are right to be confused and angry.
 
 ### Boolean (AKA True or False)
-boolean: True or False statements – we'll talk more about these later.
+In programming it is incredibly useful to be able to measure things in a binary fashion. A boolean is just that: True or False statements – we'll talk more about these in the next section. 
   
 ```javascript
+var logical_test_1 = true;
+var logical_test_2 = false;
+```
+
+Something to note here, another side effect of "weakly typed" language is that booleans can actually be represented by numbers or strings.
+   
+```javascript
 var logical_test_1 = "true";	//string that will return true if tested
-var logical_test_2 = 1;		//integer that will return true if tested
+var logical_test_2 = 1;		//number that will return true if tested
 var logical_test_3 = true;	//bool that will return true if tested
 var logical_test_4 = "false";	//string that will return false if tested
-var logical_test_5 = 0;		//integer that will return false if tested
+var logical_test_5 = 0;		//number that will return false if tested
 var logical_test_6 = false;	//bool that will return false if tested
 ```
+
 
 ### Arrays
 Arrays are variables that are more like a group of multiple variables, separated by commas. In JavaScript, 
