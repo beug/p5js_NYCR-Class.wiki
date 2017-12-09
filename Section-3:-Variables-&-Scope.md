@@ -137,6 +137,10 @@ var short_pi = 3.14159265359
 //also can be negative numbers
 var neg_pi = -3.14159265359
 ```
+### Okay but what do I need a variable for?
+The answer is most likely everything. We've been using numbers a lot so far, and we've been able to produce some pretty nifty results. But for even niftier results we can replace the hard coded numbers with variables, so that we can change them over time, or not have to remember them. In theory at least, this has the added benefit of making our code easier to understand if someone else is looking at.
+
+For the most basic example 
 
 ### [Strings](https://www.w3schools.com/js/js_strings.asp):
 A string: can be any letter/character or phrase/characters **Note the quotation marks around the contents when we declare strings below** 
@@ -296,7 +300,7 @@ here in the <head> section of our page, right after we load our p5js file
   <head>
     <title>Snippets!</title>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/0.5.15/p5.js"></script>
-    *<script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/0.5.16/addons/p5.dom.js"></script>*
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/0.5.16/addons/p5.dom.js"></script>
     <link href="style.css" rel="stylesheet">
   </head>
 ```
