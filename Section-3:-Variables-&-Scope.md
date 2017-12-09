@@ -271,7 +271,7 @@ output:
 > clam
 ```
 
-### Why be restricted? Full Page Canvas as Background
+## Section 3d: Let's use some variables starting to make a full page canvas
 
 To create a canvas that fills your webpage and stays in the background, add this to your code:
 
@@ -290,13 +290,13 @@ In order for this to work however, we need to add the DOM library to our project
 ```
 <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/0.5.16/addons/p5.dom.js"></script>
 ```
-
+here in the <head> section of our page, right after we load our p5js file
 
 ```html
   <head>
     <title>Snippets!</title>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/0.5.15/p5.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/0.5.16/addons/p5.dom.js"></script>
+    *<script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/0.5.16/addons/p5.dom.js"></script>*
     <link href="style.css" rel="stylesheet">
   </head>
 ```
