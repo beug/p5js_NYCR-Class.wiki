@@ -46,7 +46,7 @@ We can name our variables anything we want, except things that are reserved by j
 _- [Wikipedia](https://en.wikipedia.org/wiki/Naming_convention_(programming)#Readability)_
 
 ## Section 3b: The scope of the variable
-#### Global Scope
+### Global Scope
 
 When we declare a variable with global scope, that means we are giving every part of our program access to that variable. To define a variable with global scope, we use either ``var`` or ``const`` and we declare them outside of the ``setup()`` and ``draw()`` functions. Typically this is done at the top of the program for readability.
 
@@ -68,7 +68,7 @@ function draw(){
 }
 ```
 
-#### Local Scope
+### Local Scope
 If we need to declare a variable inside of function, we absolutely can, and often we will need to. That is the time to use ``let`` as our declaration.
 
 Here's an example that is mostly complete, but it will break:
@@ -105,9 +105,9 @@ The reason for this is because when we declare ``let y = "ninety-nine";`` in ``s
 
 	
 ## Section 3c: Data Types
-#### W3Schools Full Reference on [Javascript Data Types](https://www.w3schools.com/js/js_datatypes.asp)
+### W3Schools Full Reference on [Javascript Data Types](https://www.w3schools.com/js/js_datatypes.asp)
 
-#### [Numbers](https://www.w3schools.com/js/js_numbers.asp)
+### [Numbers](https://www.w3schools.com/js/js_numbers.asp)
 
 JavaScript numbers are always stored as double precision floating point numbers – this means they can have decimals or not. This is different from most other languages that define ``int`` and ``float`` as two different things, but in javascript land... it is a lot more loosey goose.
 
@@ -138,7 +138,7 @@ var short_pi = 3.14159265359
 var neg_pi = -3.14159265359
 ```
 
-#### Strings
+### Strings:
 A string: can be any letter/character or phrase/characters **Note the quotation marks around the contents when we declare strings below** 
 
 ```javascript
@@ -179,8 +179,8 @@ the console will produce the following output:
 
 In the case of the first output, javascript assumes we want to recast ``my_number`` to a string and concatenate it with ``my_string`` creating a new string: [37][47]. But when we use the multiply operator, it recasts the ``my_string`` to a number and multiplies it with ``my_number`` giving us the new number: ``1,739``. Don't worry – you are right to be confused and angry.
 
-#### Boolean (AKA True or False)
-boolean: True or False statements – we'll talk more about these.
+### Boolean (AKA True or False)
+boolean: True or False statements – we'll talk more about these later.
   
 ```javascript
 var logical_test_1 = "true";	//string that will return true if tested
@@ -191,7 +191,21 @@ var logical_test_5 = 0;		//integer that will return false if tested
 var logical_test_6 = false;	//bool that will return false if tested
 ```
 
-  * arrays
+### Arrays
+Arrays are variables that are more like a group of multiple variables, separated by commas. In JavaScript, 
+
+```
+var my_num_array = [0,1,2,3,4];
+var my_str_array = ["zero", "one", "two", "three", "four"];
+```
+
+```
+let array_of_nums = [0,45,37,33,6,4];
+let array_of_strings = ["a", "b", "c", "lazy", "dog"];
+let array_of_nums_n_strings = [1, "bath", 300, "hats"];
+let multidimensional_array = [[1,2],[3,4],["hello world", "goodnight moon"]];
+```
+
 * __how the DOM intereperets__
 
 
