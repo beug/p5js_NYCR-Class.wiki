@@ -194,12 +194,13 @@ var logical_test_6 = false;	//bool that will return false if tested
 ### Arrays
 Arrays are variables that are more like a group of multiple variables, separated by commas. In JavaScript, 
 
-```
+```javascript
 var my_num_array = [0,1,2,3,4];
 var my_str_array = ["zero", "one", "two", "three", "four"];
 ```
 
-```
+
+```javascript
 let array_of_nums = [0,45,37,33,6,4];
 let array_of_strings = ["a", "b", "c", "lazy", "dog"];
 let array_of_nums_n_strings = [1, "bath", 300, "hats"];
