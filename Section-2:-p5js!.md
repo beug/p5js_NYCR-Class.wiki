@@ -82,13 +82,13 @@ When we start a line with the word *``function``* we are indicating to javascrip
 
 By default, a p5js sketch will add a canvas element the body of our HTML. Unfortunately it's not very generous with the canvas size and it defaults to 100 pixels x 100 pixels.
 
-We can specify a few things in our setup function if we know them in advance. For example, if we know that we want our sketch to have a workspace of 640x480 pixels we can **call** the [``createCanvas();``](https://p5js.org/reference/#/p5/createCanvas) function as a line of code during our setup function. Similar to ``setup()`` and ``draw()``, ``createCanvas()`` is a function that was already defined in the p5js framework that into our html page. Unlike these previously discussed built-in functions,  ``createCanvas()`` **DOES** take arguments and since it has already been defined in the p5js framework, instead of declaring it, we execute it.
+We can specify a few things in our setup function if we know them in advance. For example, if we know that we want our sketch to have a workspace of 640x480 pixels we can **call** the [``createCanvas();``](https://p5js.org/reference/#/p5/createCanvas) function as a line of code during our setup function. Similar to ``setup()`` and ``draw()``, ``createCanvas()`` is a function that was already defined in the p5js framework that we added into our html page. Unlike these previously discussed built-in functions,  ``createCanvas()`` **DOES** take arguments and since it has already been defined in the p5js framework, instead of declaring it with the word function, we simply call it by putting it in our setup function.
 
 | Name of function |( arguments )| Example | Description|
 |------------------|-------------|---|---|
 | [``createCanvas();``](https://p5js.org/reference/#/p5/createCanvas)| (width, height, renderer);| 
 
-width and height are required, renderer is optional, but let's choose one and put it in for good measure. There canvas has two renderers available, P2D for 2-dimensional artwork, and WEBGL for 3-dimensional artwork. Let's start with P2D for now...
+For [``createCanvas();``] width and height are required, the renderer is optional, but let's choose one and put it in for good measure. There canvas has two renderers available, P2D for 2-dimensional artwork, and WEBGL for 3-dimensional artwork. Let's start with P2D for now...
 
 ```javascript
 function setup(){
