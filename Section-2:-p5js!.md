@@ -70,7 +70,7 @@ Once draw is called, it excecutes the code inside the curly braces indefinitely.
 
 ### Syntax & Structure
 
-When we start a line with the word *``function``* we are declaring to javascript that what that comes next is going to be a set of commands to follow. The syntax has a few components. *``function``* is the declaration, then it needs a name – functions can have any name you give them, (but [``setup()``](https://p5js.org/reference/#/p5/setup) and [``draw()``](https://p5js.org/reference/#/p5/draw) are kind of special). Then the parentheses which is where normally you would supply arguments or paramaters for the function to us, but in these two cases there are none – more on that later. And then finally curly braces. 
+When we start a line with the word *``function``* we are indicating to javascript that what comes next is going to be a name of a function, followed by a set of commands to execute when that function is called. The syntax has a few components. *``function``* is the declaration, then it needs a name –functions can be named a seemingly infinite number of things, and we'll create and name our own functions in future sections– but [``setup()``](https://p5js.org/reference/#/p5/setup) and [``draw()``](https://p5js.org/reference/#/p5/draw) are kind of special. After the name, the next element is parentheses which is where normally you would supply arguments or parameters for the function to use, but in these two cases there are none – more on that later. And then finally curly braces to frame in the code that your function is going to execute. 
 
 | declaration   | Name of function |(arguments)| {code to be executed}|
 |---------------|------------------|-------------|------------------------|
@@ -100,7 +100,7 @@ function draw(){
 }
 ```
 #### Asking the browser to follow instructions
-When we ask the browser to [``createCanvas();``](https://p5js.org/reference/#/p5/createCanvas) we're explicitly asking it to complete this instruction. If we get it wrong, our sketch will not run correctly, and we should see an explaination of why in the console. 
+When we ask the browser to [``createCanvas();``](https://p5js.org/reference/#/p5/createCanvas) we're explicitly asking it to complete this instruction. If we get it wrong, our sketch will not run correctly, and we should see an explanation of why in the console. 
 
 An example where we try to initialize createCanvas with things that p5js doesn't know about:
 
@@ -180,7 +180,7 @@ function draw(){
 }
 ```
 
-### Shape Primatives
+### Shape Primitives
 There are many shape primitives in p5js, here are a few examples to start with:
 
 | Name of function |( arguments )| Example | Description |
@@ -195,7 +195,7 @@ There are many shape primitives in p5js, here are a few examples to start with:
 So we've defined our canvas as 640 pixels across the horizontal axis and 480 pixels on the vertical axis. So now we have a grid of 307,200 pixels – each one with their own unique address. Just like in math class when you were a kid and learned about graphs with an x and y axis, our canvas is now like that, except 0,0 is the top left corner, and any number above zero on either brings us into the canvas. On the vice versa, negative numbers will move you off-screen 📺 (this can be handy sometimes).
 
 ### mouseX / mouseY
-Now that we've talked about axis, naturally we need to cut straight to mouse position. mouseX and mouseY are one of the niftiest and easist little built-in interactivity tricks in p5js. They are just what they sound like – whenever your mouse moves on the canvas, p5 will get a callback from the browser that will return the position of the mouse. Unlike most of the other syntax we've seen in p5js thus far, ``mouseX`` and ``mouseY`` don't work like functions – they are more like variables that get updated by the browser at the speed of our sketch. We call them just by using their name, and they return a numeric value based on the Axis that we discussed in the previous section.
+Now that we've talked about axis, naturally we need to cut straight to mouse position. mouseX and mouseY are one of the niftiest and easiest little built-in interactivity tricks in p5js. They are just what they sound like – whenever your mouse moves on the canvas, p5 will get a callback from the browser that will return the position of the mouse. Unlike most of the other syntax we've seen in p5js thus far, ``mouseX`` and ``mouseY`` don't work like functions – they are more like variables that get updated by the browser at the speed of our sketch. We call them just by using their name, and they return a numeric value based on the Axis that we discussed in the previous section.
 
 TODO: insert image
 
@@ -212,7 +212,7 @@ __On a mac using chrome:__
 __On a mac using safari:__
 
 * press option + command + c
-* \-->Develope \-->Show JavaScript Console
+* \-->Develop \-->Show JavaScript Console
 
 (you may have to enable the developer preferences in the advanced section)
 
@@ -291,7 +291,7 @@ function draw(){
 
 ## Section 2f Let's make some maths!
 
-### Basic arithmatic operations:
+### Basic arithmetic operations:
 
 * ``+`` addition
 * ``-`` subtraction
@@ -369,7 +369,7 @@ function draw(){
 
 ## Section 2g Shape Settings
 
-These are a few more functions that allow you to control the fill color, the color outline and the thickness of the outline. P5js gives us a multitude of ways to work with color and colorModes. For simplification I'm only outlining one method – RGB[A]
+These are a few more functions that allow you to control the fill color, the color outline and the thickness of the outline. p5js gives us a multitude of ways to work with color and colorModes. For simplicity I'm only outlining one method – RGB[A]
 
 | Name of function |( arguments )| Example | Description |
 |------------------|-------------|-------------|----------|
